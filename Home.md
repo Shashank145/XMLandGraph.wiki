@@ -1,13 +1,13 @@
 Welcome to the XMLandGraph wiki!
 
-Create excel file (eg. gDetails.xlsx) at any path in local repository to fetch and process details.
+Create excel file (eg. gDetails.xlsx) at any path to fetch and process details.
 
 ![image](https://github.com/user-attachments/assets/05066825-051b-479f-8f78-d34f457ac5b4)
 
 
 Postman Request
 
-![PostMan_Curl](https://github.com/user-attachments/assets/63d422f8-fb70-4466-83fa-6d9d4a222d19)
+![image](https://github.com/user-attachments/assets/8d06ba81-4496-4000-b6f8-28e02e36f74c)
 
 
 API Response: Graph generated at given path
